@@ -196,3 +196,5 @@ contract BaseSocialToken {
         return "BaseSocialToken - Post, like, comment, follow and build your on-chain social hub!";
     }
 }
+[block:44431639 txIndex:135]from: 0x9F7...9a5fCto: BaseSocialToken.(constructor)value: 0 weidata: 0x60a...20033logs: 0hash: 0xafe...5d5c6
+[Verification] Contract deployed. 
